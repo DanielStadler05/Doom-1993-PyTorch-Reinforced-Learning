@@ -1,0 +1,106 @@
+{
+  "run_name": "dtc_shaped_s2",
+  "config_file": "D:\\Plug\\SlutProjekt\\configs\\defend_the_center_shaped.yaml",
+  "config": {
+    "run_name": "dtc_shaped_s2",
+    "output_dir": "results",
+    "env": {
+      "scenario": "defend_the_center",
+      "obs_mode": "pixels",
+      "frame_stack": 1,
+      "frame_skip": 4,
+      "img_size": [
+        100,
+        156
+      ],
+      "obs_color": "rgb",
+      "crop_top": 40,
+      "crop_bottom": 0,
+      "crop_sides": 4,
+      "render_hud": false,
+      "render_weapon": true,
+      "render_crosshair": false,
+      "render_particles": true,
+      "render_decals": true,
+      "screen_flashes": false,
+      "doom_skill": null,
+      "episode_timeout": null,
+      "action_set": "single_button",
+      "max_episode_steps": null
+    },
+    "reward": {
+      "mode": "shaped",
+      "weights": {
+        "kill": 1.0,
+        "damage_dealt": 0.02,
+        "ammo": 0.005,
+        "health_loss": 0.01,
+        "death": 2.0,
+        "alive": 0.0
+      }
+    },
+    "ppo": {
+      "total_timesteps": 200000,
+      "n_envs": 2,
+      "n_steps": 2048,
+      "batch_size": 32,
+      "n_epochs": 3,
+      "learning_rate": 0.0001,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_range": 0.2,
+      "ent_coef": 0.0,
+      "vf_coef": 0.5,
+      "max_grad_norm": 0.5,
+      "features_dim": 256,
+      "device": "auto",
+      "torch_num_threads": 1,
+      "subprocess_envs": true,
+      "seed": 2,
+      "verbose": 1
+    },
+    "eval": {
+      "eval_freq": 20000,
+      "n_eval_episodes": 10,
+      "save_best": true
+    },
+    "logging": {
+      "checkpoint_freq": 50000,
+      "log_every_episodes": 10,
+      "window": 50,
+      "tensorboard": true
+    }
+  },
+  "cli_args": {
+    "config": "configs/defend_the_center_shaped.yaml",
+    "run_name": "dtc_shaped_s2",
+    "timesteps": 200000,
+    "seed": 2,
+    "n_envs": null,
+    "device": null,
+    "output_dir": null,
+    "resume": null,
+    "overwrite": true,
+    "no_tensorboard": false,
+    "cpu_offset": 5
+  },
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.11.0+cu128",
+  "torch_cuda_available": true,
+  "cuda_version": "12.8",
+  "stable_baselines3": "2.9.2",
+  "numpy": "2.5.5",
+  "started_at": "2026-12-17 00:12:46",
+  "device": "cuda",
+  "policy": "CnnPolicy",
+  "policy_kwargs": {
+    "features_extractor_kwargs": {
+      "features_dim": 256
+    }
+  },
+  "n_envs": 2,
+  "elapsed_seconds": 949.8,
+  "final_timesteps": 200704,
+  "finished_at": "2026-12-17 00:28:36"
+}

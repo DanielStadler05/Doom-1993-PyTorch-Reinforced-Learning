@@ -1,0 +1,738 @@
+{
+  "label": "dtc_native_s3",
+  "model": "results\\runs\\dtc_native_s3\\final_model.zip",
+  "policy": "ppo",
+  "config_path": "results\\runs\\dtc_native_s3\\config.yaml",
+  "scenario": "defend_the_center",
+  "obs_mode": "pixels",
+  "reward_mode": "native",
+  "deterministic": true,
+  "episodes_requested": 30,
+  "seed": 12345,
+  "summary": {
+    "episodes": 30,
+    "reward": {
+      "mean": 12.7,
+      "std": 2.635020556529556,
+      "min": 6.0,
+      "max": 18.0,
+      "median": 13.0
+    },
+    "native_reward": {
+      "mean": 12.7,
+      "std": 2.635020556529556,
+      "min": 6.0,
+      "max": 18.0,
+      "median": 13.0
+    },
+    "steps": {
+      "mean": 240.26666666666668,
+      "std": 39.465540524473866,
+      "min": 137.0,
+      "max": 312.0,
+      "median": 233.0
+    },
+    "game_time_s": {
+      "mean": 27.45933333333333,
+      "std": 4.510733815639707,
+      "min": 15.66,
+      "max": 35.66,
+      "median": 26.630000000000003
+    },
+    "kills": {
+      "mean": 13.7,
+      "std": 2.635020556529556,
+      "min": 7.0,
+      "max": 19.0,
+      "median": 14.0
+    },
+    "hits": {
+      "mean": 13.7,
+      "std": 2.635020556529556,
+      "min": 7.0,
+      "max": 19.0,
+      "median": 14.0
+    },
+    "shots": {
+      "mean": 25.766666666666666,
+      "std": 1.2565384549980505,
+      "min": 19.0,
+      "max": 26.0,
+      "median": 26.0
+    },
+    "accuracy": {
+      "mean": 0.5302294197031039,
+      "std": 0.09425598192473882,
+      "min": 0.3684210526315789,
+      "max": 0.7307692307692307,
+      "median": 0.5384615384615384
+    },
+    "damage_dealt": {
+      "mean": 137.33333333333334,
+      "std": 27.800879282657394,
+      "min": 75.0,
+      "max": 180.0,
+      "median": 140.0
+    },
+    "damage_taken": {
+      "mean": 106.6,
+      "std": 6.156839015815392,
+      "min": 100.0,
+      "max": 128.0,
+      "median": 104.0
+    },
+    "final_health": {
+      "mean": -6.6,
+      "std": 6.156839015815393,
+      "min": -28.0,
+      "max": 0.0,
+      "median": -4.0
+    },
+    "final_ammo": {
+      "mean": 0.23333333333333334,
+      "std": 1.2565384549980507,
+      "min": 0.0,
+      "max": 7.0,
+      "median": 0.0
+    },
+    "rate_death": 1.0,
+    "rate_timeout": 0.0,
+    "rate_objective": 0.0,
+    "reward_components_mean": {
+      "native": 12.7
+    },
+    "wall_time_s": 49.2
+  },
+  "episodes": [
+    {
+      "reward": 15.0,
+      "native_reward": 15.0,
+      "steps": 300,
+      "game_time_s": 34.29,
+      "kills": 16.0,
+      "hits": 16.0,
+      "shots": 26.0,
+      "accuracy": 0.6153846153846154,
+      "damage_dealt": 165.0,
+      "damage_taken": 114.0,
+      "final_health": -14.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 15.0
+      },
+      "episode": 0,
+      "seed": 12345
+    },
+    {
+      "reward": 16.0,
+      "native_reward": 16.0,
+      "steps": 286,
+      "game_time_s": 32.69,
+      "kills": 17.0,
+      "hits": 17.0,
+      "shots": 26.0,
+      "accuracy": 0.6538461538461539,
+      "damage_dealt": 175.0,
+      "damage_taken": 102.0,
+      "final_health": -2.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 16.0
+      },
+      "episode": 1,
+      "seed": 12346
+    },
+    {
+      "reward": 13.0,
+      "native_reward": 13.0,
+      "steps": 211,
+      "game_time_s": 24.11,
+      "kills": 14.0,
+      "hits": 14.0,
+      "shots": 26.0,
+      "accuracy": 0.5384615384615384,
+      "damage_dealt": 140.0,
+      "damage_taken": 120.0,
+      "final_health": -20.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 13.0
+      },
+      "episode": 2,
+      "seed": 12347
+    },
+    {
+      "reward": 11.0,
+      "native_reward": 11.0,
+      "steps": 205,
+      "game_time_s": 23.43,
+      "kills": 12.0,
+      "hits": 12.0,
+      "shots": 26.0,
+      "accuracy": 0.46153846153846156,
+      "damage_dealt": 95.0,
+      "damage_taken": 104.0,
+      "final_health": -4.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 11.0
+      },
+      "episode": 3,
+      "seed": 12348
+    },
+    {
+      "reward": 14.0,
+      "native_reward": 14.0,
+      "steps": 265,
+      "game_time_s": 30.29,
+      "kills": 15.0,
+      "hits": 15.0,
+      "shots": 26.0,
+      "accuracy": 0.5769230769230769,
+      "damage_dealt": 150.0,
+      "damage_taken": 102.0,
+      "final_health": -2.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 14.0
+      },
+      "episode": 4,
+      "seed": 12349
+    },
+    {
+      "reward": 6.0,
+      "native_reward": 6.0,
+      "steps": 137,
+      "game_time_s": 15.66,
+      "kills": 7.0,
+      "hits": 7.0,
+      "shots": 19.0,
+      "accuracy": 0.3684210526315789,
+      "damage_dealt": 75.0,
+      "damage_taken": 104.0,
+      "final_health": -4.0,
+      "final_ammo": 7.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 6.0
+      },
+      "episode": 5,
+      "seed": 12350
+    },
+    {
+      "reward": 14.0,
+      "native_reward": 14.0,
+      "steps": 216,
+      "game_time_s": 24.69,
+      "kills": 15.0,
+      "hits": 15.0,
+      "shots": 26.0,
+      "accuracy": 0.5769230769230769,
+      "damage_dealt": 155.0,
+      "damage_taken": 104.0,
+      "final_health": -4.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 14.0
+      },
+      "episode": 6,
+      "seed": 12351
+    },
+    {
+      "reward": 14.0,
+      "native_reward": 14.0,
+      "steps": 260,
+      "game_time_s": 29.71,
+      "kills": 15.0,
+      "hits": 15.0,
+      "shots": 26.0,
+      "accuracy": 0.5769230769230769,
+      "damage_dealt": 165.0,
+      "damage_taken": 128.0,
+      "final_health": -28.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 14.0
+      },
+      "episode": 7,
+      "seed": 12352
+    },
+    {
+      "reward": 9.0,
+      "native_reward": 9.0,
+      "steps": 203,
+      "game_time_s": 23.2,
+      "kills": 10.0,
+      "hits": 10.0,
+      "shots": 26.0,
+      "accuracy": 0.38461538461538464,
+      "damage_dealt": 110.0,
+      "damage_taken": 116.0,
+      "final_health": -16.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 9.0
+      },
+      "episode": 8,
+      "seed": 12353
+    },
+    {
+      "reward": 10.0,
+      "native_reward": 10.0,
+      "steps": 257,
+      "game_time_s": 29.37,
+      "kills": 11.0,
+      "hits": 11.0,
+      "shots": 26.0,
+      "accuracy": 0.4230769230769231,
+      "damage_dealt": 95.0,
+      "damage_taken": 104.0,
+      "final_health": -4.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 10.0
+      },
+      "episode": 9,
+      "seed": 12354
+    },
+    {
+      "reward": 11.0,
+      "native_reward": 11.0,
+      "steps": 248,
+      "game_time_s": 28.34,
+      "kills": 12.0,
+      "hits": 12.0,
+      "shots": 26.0,
+      "accuracy": 0.46153846153846156,
+      "damage_dealt": 120.0,
+      "damage_taken": 100.0,
+      "final_health": 0.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 11.0
+      },
+      "episode": 10,
+      "seed": 12355
+    },
+    {
+      "reward": 14.0,
+      "native_reward": 14.0,
+      "steps": 237,
+      "game_time_s": 27.09,
+      "kills": 15.0,
+      "hits": 15.0,
+      "shots": 26.0,
+      "accuracy": 0.5769230769230769,
+      "damage_dealt": 155.0,
+      "damage_taken": 102.0,
+      "final_health": -2.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 14.0
+      },
+      "episode": 11,
+      "seed": 12356
+    },
+    {
+      "reward": 9.0,
+      "native_reward": 9.0,
+      "steps": 204,
+      "game_time_s": 23.31,
+      "kills": 10.0,
+      "hits": 10.0,
+      "shots": 26.0,
+      "accuracy": 0.38461538461538464,
+      "damage_dealt": 90.0,
+      "damage_taken": 108.0,
+      "final_health": -8.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 9.0
+      },
+      "episode": 12,
+      "seed": 12357
+    },
+    {
+      "reward": 15.0,
+      "native_reward": 15.0,
+      "steps": 228,
+      "game_time_s": 26.06,
+      "kills": 16.0,
+      "hits": 16.0,
+      "shots": 26.0,
+      "accuracy": 0.6153846153846154,
+      "damage_dealt": 155.0,
+      "damage_taken": 106.0,
+      "final_health": -6.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 15.0
+      },
+      "episode": 13,
+      "seed": 12358
+    },
+    {
+      "reward": 10.0,
+      "native_reward": 10.0,
+      "steps": 177,
+      "game_time_s": 20.23,
+      "kills": 11.0,
+      "hits": 11.0,
+      "shots": 26.0,
+      "accuracy": 0.4230769230769231,
+      "damage_dealt": 120.0,
+      "damage_taken": 102.0,
+      "final_health": -2.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 10.0
+      },
+      "episode": 14,
+      "seed": 12359
+    },
+    {
+      "reward": 11.0,
+      "native_reward": 11.0,
+      "steps": 217,
+      "game_time_s": 24.8,
+      "kills": 12.0,
+      "hits": 12.0,
+      "shots": 26.0,
+      "accuracy": 0.46153846153846156,
+      "damage_dealt": 140.0,
+      "damage_taken": 110.0,
+      "final_health": -10.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 11.0
+      },
+      "episode": 15,
+      "seed": 12360
+    },
+    {
+      "reward": 10.0,
+      "native_reward": 10.0,
+      "steps": 199,
+      "game_time_s": 22.74,
+      "kills": 11.0,
+      "hits": 11.0,
+      "shots": 26.0,
+      "accuracy": 0.4230769230769231,
+      "damage_dealt": 145.0,
+      "damage_taken": 108.0,
+      "final_health": -8.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 10.0
+      },
+      "episode": 16,
+      "seed": 12361
+    },
+    {
+      "reward": 18.0,
+      "native_reward": 18.0,
+      "steps": 312,
+      "game_time_s": 35.66,
+      "kills": 19.0,
+      "hits": 19.0,
+      "shots": 26.0,
+      "accuracy": 0.7307692307692307,
+      "damage_dealt": 175.0,
+      "damage_taken": 102.0,
+      "final_health": -2.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 18.0
+      },
+      "episode": 17,
+      "seed": 12362
+    },
+    {
+      "reward": 14.0,
+      "native_reward": 14.0,
+      "steps": 214,
+      "game_time_s": 24.46,
+      "kills": 15.0,
+      "hits": 15.0,
+      "shots": 26.0,
+      "accuracy": 0.5769230769230769,
+      "damage_dealt": 160.0,
+      "damage_taken": 104.0,
+      "final_health": -4.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 14.0
+      },
+      "episode": 18,
+      "seed": 12363
+    },
+    {
+      "reward": 12.0,
+      "native_reward": 12.0,
+      "steps": 222,
+      "game_time_s": 25.37,
+      "kills": 13.0,
+      "hits": 13.0,
+      "shots": 26.0,
+      "accuracy": 0.5,
+      "damage_dealt": 125.0,
+      "damage_taken": 106.0,
+      "final_health": -6.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 12.0
+      },
+      "episode": 19,
+      "seed": 12364
+    },
+    {
+      "reward": 15.0,
+      "native_reward": 15.0,
+      "steps": 270,
+      "game_time_s": 30.86,
+      "kills": 16.0,
+      "hits": 16.0,
+      "shots": 26.0,
+      "accuracy": 0.6153846153846154,
+      "damage_dealt": 115.0,
+      "damage_taken": 102.0,
+      "final_health": -2.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 15.0
+      },
+      "episode": 20,
+      "seed": 12365
+    },
+    {
+      "reward": 17.0,
+      "native_reward": 17.0,
+      "steps": 296,
+      "game_time_s": 33.83,
+      "kills": 18.0,
+      "hits": 18.0,
+      "shots": 26.0,
+      "accuracy": 0.6923076923076923,
+      "damage_dealt": 170.0,
+      "damage_taken": 104.0,
+      "final_health": -4.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 17.0
+      },
+      "episode": 21,
+      "seed": 12366
+    },
+    {
+      "reward": 13.0,
+      "native_reward": 13.0,
+      "steps": 262,
+      "game_time_s": 29.94,
+      "kills": 14.0,
+      "hits": 14.0,
+      "shots": 26.0,
+      "accuracy": 0.5384615384615384,
+      "damage_dealt": 125.0,
+      "damage_taken": 100.0,
+      "final_health": 0.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 13.0
+      },
+      "episode": 22,
+      "seed": 12367
+    },
+    {
+      "reward": 15.0,
+      "native_reward": 15.0,
+      "steps": 292,
+      "game_time_s": 33.37,
+      "kills": 16.0,
+      "hits": 16.0,
+      "shots": 26.0,
+      "accuracy": 0.6153846153846154,
+      "damage_dealt": 160.0,
+      "damage_taken": 102.0,
+      "final_health": -2.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 15.0
+      },
+      "episode": 23,
+      "seed": 12368
+    },
+    {
+      "reward": 14.0,
+      "native_reward": 14.0,
+      "steps": 266,
+      "game_time_s": 30.4,
+      "kills": 15.0,
+      "hits": 15.0,
+      "shots": 26.0,
+      "accuracy": 0.5769230769230769,
+      "damage_dealt": 165.0,
+      "damage_taken": 102.0,
+      "final_health": -2.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 14.0
+      },
+      "episode": 24,
+      "seed": 12369
+    },
+    {
+      "reward": 10.0,
+      "native_reward": 10.0,
+      "steps": 224,
+      "game_time_s": 25.6,
+      "kills": 11.0,
+      "hits": 11.0,
+      "shots": 26.0,
+      "accuracy": 0.4230769230769231,
+      "damage_dealt": 120.0,
+      "damage_taken": 112.0,
+      "final_health": -12.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 10.0
+      },
+      "episode": 25,
+      "seed": 12370
+    },
+    {
+      "reward": 15.0,
+      "native_reward": 15.0,
+      "steps": 277,
+      "game_time_s": 31.66,
+      "kills": 16.0,
+      "hits": 16.0,
+      "shots": 26.0,
+      "accuracy": 0.6153846153846154,
+      "damage_dealt": 180.0,
+      "damage_taken": 110.0,
+      "final_health": -10.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 15.0
+      },
+      "episode": 26,
+      "seed": 12371
+    },
+    {
+      "reward": 12.0,
+      "native_reward": 12.0,
+      "steps": 274,
+      "game_time_s": 31.31,
+      "kills": 13.0,
+      "hits": 13.0,
+      "shots": 26.0,
+      "accuracy": 0.5,
+      "damage_dealt": 130.0,
+      "damage_taken": 106.0,
+      "final_health": -6.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 12.0
+      },
+      "episode": 27,
+      "seed": 12372
+    },
+    {
+      "reward": 11.0,
+      "native_reward": 11.0,
+      "steps": 229,
+      "game_time_s": 26.17,
+      "kills": 12.0,
+      "hits": 12.0,
+      "shots": 26.0,
+      "accuracy": 0.46153846153846156,
+      "damage_dealt": 110.0,
+      "damage_taken": 108.0,
+      "final_health": -8.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 11.0
+      },
+      "episode": 28,
+      "seed": 12373
+    },
+    {
+      "reward": 13.0,
+      "native_reward": 13.0,
+      "steps": 220,
+      "game_time_s": 25.14,
+      "kills": 14.0,
+      "hits": 14.0,
+      "shots": 26.0,
+      "accuracy": 0.5384615384615384,
+      "damage_dealt": 135.0,
+      "damage_taken": 106.0,
+      "final_health": -6.0,
+      "final_ammo": 0.0,
+      "died": true,
+      "end_reason": "death",
+      "reward_components": {
+        "native": 13.0
+      },
+      "episode": 29,
+      "seed": 12374
+    }
+  ]
+}

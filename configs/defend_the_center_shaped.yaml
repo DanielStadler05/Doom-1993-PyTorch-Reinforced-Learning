@@ -1,0 +1,65 @@
+# Primary experiment: PPO from pixels on defend_the_center with custom reward shaping.
+# Observation recipe follows the classic ViZDoom setup: single cropped RGB frame
+# (crop the top 40 px of ceiling, 4 px at the sides, resize 50% -> 100x156).
+run_name: defend_the_center_shaped
+output_dir: results
+
+env:
+  scenario: defend_the_center
+  obs_mode: pixels
+  frame_stack: 1
+  frame_skip: 4          # 4 game tics (≈0.114 s) per agent decision
+  img_size: [100, 156]   # [height, width] after cropping
+  obs_color: rgb
+  crop_top: 40
+  crop_bottom: 0
+  crop_sides: 4
+  render_hud: false
+  render_weapon: true
+  render_crosshair: false
+  render_particles: true
+  render_decals: true
+  screen_flashes: false
+  doom_skill: null       # scenario default (3)
+  episode_timeout: null  # scenario default (2100 tics = 60 s)
+  action_set: single_button   # one of turn_left / turn_right / attack per step
+
+reward:
+  mode: shaped
+  weights:
+    kill: 1.0            # +1.0 per enemy killed (same scale as the native task reward)
+    damage_dealt: 0.02   # +0.02 per HP dealt (~+0.2 per hit) — dense aiming signal
+    ammo: 0.005          # -0.005 per bullet fired (only 26 rounds available)
+    health_loss: 0.01    # -0.01 per HP lost
+    death: 2.0           # -2.0 extra penalty when the agent dies
+    alive: 0.0           # optional survival bonus
+
+ppo:
+  total_timesteps: 200000
+  n_envs: 2
+  n_steps: 2048          # 4096 samples per rollout
+  batch_size: 32
+  n_epochs: 3
+  learning_rate: 0.0001
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.0
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  features_dim: 256
+  device: auto
+  torch_num_threads: 1
+  seed: 42
+  verbose: 1
+
+eval:
+  eval_freq: 20000       # env steps
+  n_eval_episodes: 10
+  save_best: true
+
+logging:
+  checkpoint_freq: 50000 # env steps
+  log_every_episodes: 10
+  window: 50
+  tensorboard: true

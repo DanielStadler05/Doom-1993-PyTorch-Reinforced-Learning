@@ -1,0 +1,13 @@
+# Python / tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.tmp_*
+
+# ViZDoom runtime files
+_vizdoom.ini
+
+# Intermediate training snapshots (large and regenerable).
+# Per-run final_model.zip, best_model/, logs, metrics and TensorBoard events are kept.
+results/runs/*/checkpoints/

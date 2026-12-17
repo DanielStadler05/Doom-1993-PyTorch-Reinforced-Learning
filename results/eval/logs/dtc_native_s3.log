@@ -1,0 +1,49 @@
+[eval] episode   1/30: reward= +15.00 native= +15.00 kills=  16 acc=0.62 len=300 end=death
+[eval] episode   2/30: reward= +16.00 native= +16.00 kills=  17 acc=0.65 len=286 end=death
+[eval] episode   3/30: reward= +13.00 native= +13.00 kills=  14 acc=0.54 len=211 end=death
+[eval] episode   4/30: reward= +11.00 native= +11.00 kills=  12 acc=0.46 len=205 end=death
+[eval] episode   5/30: reward= +14.00 native= +14.00 kills=  15 acc=0.58 len=265 end=death
+[eval] episode   6/30: reward=  +6.00 native=  +6.00 kills=   7 acc=0.37 len=137 end=death
+[eval] episode   7/30: reward= +14.00 native= +14.00 kills=  15 acc=0.58 len=216 end=death
+[eval] episode   8/30: reward= +14.00 native= +14.00 kills=  15 acc=0.58 len=260 end=death
+[eval] episode   9/30: reward=  +9.00 native=  +9.00 kills=  10 acc=0.38 len=203 end=death
+[eval] episode  10/30: reward= +10.00 native= +10.00 kills=  11 acc=0.42 len=257 end=death
+[eval] episode  11/30: reward= +11.00 native= +11.00 kills=  12 acc=0.46 len=248 end=death
+[eval] episode  12/30: reward= +14.00 native= +14.00 kills=  15 acc=0.58 len=237 end=death
+[eval] episode  13/30: reward=  +9.00 native=  +9.00 kills=  10 acc=0.38 len=204 end=death
+[eval] episode  14/30: reward= +15.00 native= +15.00 kills=  16 acc=0.62 len=228 end=death
+[eval] episode  15/30: reward= +10.00 native= +10.00 kills=  11 acc=0.42 len=177 end=death
+[eval] episode  16/30: reward= +11.00 native= +11.00 kills=  12 acc=0.46 len=217 end=death
+[eval] episode  17/30: reward= +10.00 native= +10.00 kills=  11 acc=0.42 len=199 end=death
+[eval] episode  18/30: reward= +18.00 native= +18.00 kills=  19 acc=0.73 len=312 end=death
+[eval] episode  19/30: reward= +14.00 native= +14.00 kills=  15 acc=0.58 len=214 end=death
+[eval] episode  20/30: reward= +12.00 native= +12.00 kills=  13 acc=0.50 len=222 end=death
+[eval] episode  21/30: reward= +15.00 native= +15.00 kills=  16 acc=0.62 len=270 end=death
+[eval] episode  22/30: reward= +17.00 native= +17.00 kills=  18 acc=0.69 len=296 end=death
+[eval] episode  23/30: reward= +13.00 native= +13.00 kills=  14 acc=0.54 len=262 end=death
+[eval] episode  24/30: reward= +15.00 native= +15.00 kills=  16 acc=0.62 len=292 end=death
+[eval] episode  25/30: reward= +14.00 native= +14.00 kills=  15 acc=0.58 len=266 end=death
+[eval] episode  26/30: reward= +10.00 native= +10.00 kills=  11 acc=0.42 len=224 end=death
+[eval] episode  27/30: reward= +15.00 native= +15.00 kills=  16 acc=0.62 len=277 end=death
+[eval] episode  28/30: reward= +12.00 native= +12.00 kills=  13 acc=0.50 len=274 end=death
+[eval] episode  29/30: reward= +11.00 native= +11.00 kills=  12 acc=0.46 len=229 end=death
+[eval] episode  30/30: reward= +13.00 native= +13.00 kills=  14 acc=0.54 len=220 end=death
+
+========================================================================
+Evaluation: dtc_native_s3  (30 episodes)
+------------------------------------------------------------------------
+  episode reward         12.70 +/-  2.64  [6.0, 18.0]
+  native ViZDoom rew     12.70 +/-  2.64  [6.0, 18.0]
+  kills / episode        13.70 +/-  2.64  [7.0, 19.0]
+  hit accuracy            0.53 +/-  0.09  [0.4, 0.7]
+  shots / episode        25.77 +/-  1.26  [19.0, 26.0]
+  damage dealt          137.33 +/- 27.80  [75.0, 180.0]
+  damage taken          106.60 +/-  6.16  [100.0, 128.0]
+  episode length        240.27 +/- 39.47  [137.0, 312.0] steps (27.5 s game time)
+  final health           -6.60 +/-  6.16  [-28.0, 0.0]
+  end reasons         death=100%  timeout=0%  objective=0%
+  reward components   native=+12.70
+========================================================================
+
+[eval] Results written to D:\Plug\SlutProjekt\results\eval\dtc_native_s3.json
+EXIT=0

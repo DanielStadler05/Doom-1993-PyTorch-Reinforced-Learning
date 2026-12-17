@@ -1,0 +1,1768 @@
+Using cuda device
+[train] run=dtc_shaped_s2 scenario=defend_the_center obs=pixels reward=shaped policy=CnnPolicy device=cuda n_envs=2 timesteps=200,000
+[train] run directory: D:\Plug\SlutProjekt\results\runs\dtc_shaped_s2
+Logging to results\runs\dtc_shaped_s2\tb\PPO_1
+------------------------------------
+| episode/              |          |
+|    accuracy_mean      | 0.0835   |
+|    damage_dealt_mean  | 12.9     |
+|    damage_taken_mean  | 108      |
+|    death_rate         | 1        |
+|    hits_mean          | 1.27     |
+|    kills_mean         | 1.27     |
+|    length_mean        | 82.7     |
+|    native_reward_mean | 0.275    |
+|    reward_mean        | -1.54    |
+|    reward_std         | 1.19     |
+|    shots_mean         | 14.4     |
+| rollout/              |          |
+|    ep_len_mean        | 82.7     |
+|    ep_rew_mean        | -1.55    |
+| time/                 |          |
+|    fps                | 249      |
+|    iterations         | 1        |
+|    time_elapsed       | 16       |
+|    total_timesteps    | 4096     |
+------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.12        |
+|    damage_dealt_mean    | 20.8        |
+|    damage_taken_mean    | 109         |
+|    death_rate           | 1           |
+|    hits_mean            | 2.1         |
+|    kills_mean           | 2.1         |
+|    length_mean          | 92.3        |
+|    native_reward_mean   | 1.1         |
+|    reward_mean          | -0.567      |
+|    reward_std           | 1.82        |
+|    shots_mean           | 16.6        |
+| rollout/                |             |
+|    ep_len_mean          | 88.2        |
+|    ep_rew_mean          | -0.982      |
+| time/                   |             |
+|    fps                  | 237         |
+|    iterations           | 2           |
+|    time_elapsed         | 34          |
+|    total_timesteps      | 8192        |
+| train/                  |             |
+|    approx_kl            | 0.008454676 |
+|    clip_fraction        | 0.0195      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.09       |
+|    explained_variance   | 0.0306      |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.222       |
+|    n_updates            | 3           |
+|    policy_gradient_loss | -0.00247    |
+|    value_loss           | 0.386       |
+-----------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.144       |
+|    damage_dealt_mean    | 26.8        |
+|    damage_taken_mean    | 107         |
+|    death_rate           | 1           |
+|    hits_mean            | 2.62        |
+|    kills_mean           | 2.62        |
+|    length_mean          | 99.5        |
+|    native_reward_mean   | 1.62        |
+|    reward_mean          | 0.0702      |
+|    reward_std           | 1.99        |
+|    shots_mean           | 17.2        |
+| rollout/                |             |
+|    ep_len_mean          | 95.7        |
+|    ep_rew_mean          | -0.348      |
+| time/                   |             |
+|    fps                  | 237         |
+|    iterations           | 3           |
+|    time_elapsed         | 51          |
+|    total_timesteps      | 12288       |
+| train/                  |             |
+|    approx_kl            | 0.011632083 |
+|    clip_fraction        | 0.144       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.05       |
+|    explained_variance   | 0.358       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.209       |
+|    n_updates            | 6           |
+|    policy_gradient_loss | -0.0103     |
+|    value_loss           | 0.396       |
+-----------------------------------------
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.155        |
+|    damage_dealt_mean    | 31.5         |
+|    damage_taken_mean    | 108          |
+|    death_rate           | 1            |
+|    hits_mean            | 2.92         |
+|    kills_mean           | 2.92         |
+|    length_mean          | 104          |
+|    native_reward_mean   | 1.92         |
+|    reward_mean          | 0.459        |
+|    reward_std           | 1.78         |
+|    shots_mean           | 18.1         |
+| rollout/                |              |
+|    ep_len_mean          | 101          |
+|    ep_rew_mean          | 0.143        |
+| time/                   |              |
+|    fps                  | 238          |
+|    iterations           | 4            |
+|    time_elapsed         | 68           |
+|    total_timesteps      | 16384        |
+| train/                  |              |
+|    approx_kl            | 0.0056095817 |
+|    clip_fraction        | 0.0555       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.02        |
+|    explained_variance   | 0.421        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.0902       |
+|    n_updates            | 9            |
+|    policy_gradient_loss | -0.00519     |
+|    value_loss           | 0.411        |
+------------------------------------------
+Eval num_timesteps=20000, episode_reward=-3.00 +/- 0.00
+Episode length: 66.20 +/- 5.83
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.17        |
+|    damage_dealt_mean    | 35          |
+|    damage_taken_mean    | 109         |
+|    death_rate           | 1           |
+|    hits_mean            | 3.18        |
+|    kills_mean           | 3.18        |
+|    length_mean          | 104         |
+|    native_reward_mean   | 2.18        |
+|    reward_mean          | 0.791       |
+|    reward_std           | 2.01        |
+|    shots_mean           | 17.9        |
+| eval/                   |             |
+|    mean_ep_length       | 66.2        |
+|    mean_reward          | -3          |
+| time/                   |             |
+|    total_timesteps      | 20000       |
+| train/                  |             |
+|    approx_kl            | 0.009616235 |
+|    clip_fraction        | 0.0777      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.965      |
+|    explained_variance   | 0.484       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.203       |
+|    n_updates            | 12          |
+|    policy_gradient_loss | -0.00478    |
+|    value_loss           | 0.415       |
+-----------------------------------------
+New best mean reward!
+------------------------------------
+| episode/              |          |
+|    accuracy_mean      | 0.169    |
+|    damage_dealt_mean  | 35.3     |
+|    damage_taken_mean  | 109      |
+|    death_rate         | 1        |
+|    hits_mean          | 3.2      |
+|    kills_mean         | 3.2      |
+|    length_mean        | 105      |
+|    native_reward_mean | 2.2      |
+|    reward_mean        | 0.816    |
+|    reward_std         | 2.13     |
+|    shots_mean         | 17.9     |
+| rollout/              |          |
+|    ep_len_mean        | 104      |
+|    ep_rew_mean        | 0.606    |
+| time/                 |          |
+|    fps                | 234      |
+|    iterations         | 5        |
+|    time_elapsed       | 87       |
+|    total_timesteps    | 20480    |
+------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.163       |
+|    damage_dealt_mean    | 30.8        |
+|    damage_taken_mean    | 108         |
+|    death_rate           | 1           |
+|    hits_mean            | 2.9         |
+|    kills_mean           | 2.9         |
+|    length_mean          | 102         |
+|    native_reward_mean   | 1.9         |
+|    reward_mean          | 0.433       |
+|    reward_std           | 2.14        |
+|    shots_mean           | 16.6        |
+| rollout/                |             |
+|    ep_len_mean          | 105         |
+|    ep_rew_mean          | 0.681       |
+| time/                   |             |
+|    fps                  | 235         |
+|    iterations           | 6           |
+|    time_elapsed         | 104         |
+|    total_timesteps      | 24576       |
+| train/                  |             |
+|    approx_kl            | 0.004394388 |
+|    clip_fraction        | 0.0288      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.985      |
+|    explained_variance   | 0.455       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.291       |
+|    n_updates            | 15          |
+|    policy_gradient_loss | -0.00235    |
+|    value_loss           | 0.511       |
+-----------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.184       |
+|    damage_dealt_mean    | 34.8        |
+|    damage_taken_mean    | 107         |
+|    death_rate           | 1           |
+|    hits_mean            | 3.66        |
+|    kills_mean           | 3.66        |
+|    length_mean          | 112         |
+|    native_reward_mean   | 2.66        |
+|    reward_mean          | 1.26        |
+|    reward_std           | 2.2         |
+|    shots_mean           | 19.1        |
+| rollout/                |             |
+|    ep_len_mean          | 107         |
+|    ep_rew_mean          | 0.921       |
+| time/                   |             |
+|    fps                  | 235         |
+|    iterations           | 7           |
+|    time_elapsed         | 121         |
+|    total_timesteps      | 28672       |
+| train/                  |             |
+|    approx_kl            | 0.005323032 |
+|    clip_fraction        | 0.0492      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.972      |
+|    explained_variance   | 0.501       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.223       |
+|    n_updates            | 18          |
+|    policy_gradient_loss | -0.00477    |
+|    value_loss           | 0.479       |
+-----------------------------------------
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.185        |
+|    damage_dealt_mean    | 36.6         |
+|    damage_taken_mean    | 108          |
+|    death_rate           | 1            |
+|    hits_mean            | 3.78         |
+|    kills_mean           | 3.78         |
+|    length_mean          | 112          |
+|    native_reward_mean   | 2.78         |
+|    reward_mean          | 1.42         |
+|    reward_std           | 2.44         |
+|    shots_mean           | 19.3         |
+| rollout/                |              |
+|    ep_len_mean          | 111          |
+|    ep_rew_mean          | 1.22         |
+| time/                   |              |
+|    fps                  | 235          |
+|    iterations           | 8            |
+|    time_elapsed         | 139          |
+|    total_timesteps      | 32768        |
+| train/                  |              |
+|    approx_kl            | 0.0056684744 |
+|    clip_fraction        | 0.0483       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.961       |
+|    explained_variance   | 0.489        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.294        |
+|    n_updates            | 21           |
+|    policy_gradient_loss | -0.00452     |
+|    value_loss           | 0.444        |
+------------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.184       |
+|    damage_dealt_mean    | 38.2        |
+|    damage_taken_mean    | 108         |
+|    death_rate           | 1           |
+|    hits_mean            | 3.8         |
+|    kills_mean           | 3.8         |
+|    length_mean          | 114         |
+|    native_reward_mean   | 2.8         |
+|    reward_mean          | 1.47        |
+|    reward_std           | 2.57        |
+|    shots_mean           | 19.4        |
+| rollout/                |             |
+|    ep_len_mean          | 114         |
+|    ep_rew_mean          | 1.51        |
+| time/                   |             |
+|    fps                  | 234         |
+|    iterations           | 9           |
+|    time_elapsed         | 156         |
+|    total_timesteps      | 36864       |
+| train/                  |             |
+|    approx_kl            | 0.005449211 |
+|    clip_fraction        | 0.0447      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.911      |
+|    explained_variance   | 0.369       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.231       |
+|    n_updates            | 24          |
+|    policy_gradient_loss | -0.00241    |
+|    value_loss           | 0.549       |
+-----------------------------------------
+Eval num_timesteps=40000, episode_reward=6.92 +/- 3.70
+Episode length: 203.70 +/- 63.85
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.199       |
+|    damage_dealt_mean    | 42.6        |
+|    damage_taken_mean    | 109         |
+|    death_rate           | 1           |
+|    hits_mean            | 4.26        |
+|    kills_mean           | 4.26        |
+|    length_mean          | 122         |
+|    native_reward_mean   | 3.26        |
+|    reward_mean          | 2.01        |
+|    reward_std           | 2.73        |
+|    shots_mean           | 20.2        |
+| eval/                   |             |
+|    mean_ep_length       | 204         |
+|    mean_reward          | 6.92        |
+| time/                   |             |
+|    total_timesteps      | 40000       |
+| train/                  |             |
+|    approx_kl            | 0.004443067 |
+|    clip_fraction        | 0.0361      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.869      |
+|    explained_variance   | 0.368       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.285       |
+|    n_updates            | 27          |
+|    policy_gradient_loss | -0.00355    |
+|    value_loss           | 0.515       |
+-----------------------------------------
+New best mean reward!
+------------------------------------
+| episode/              |          |
+|    accuracy_mean      | 0.21     |
+|    damage_dealt_mean  | 46.4     |
+|    damage_taken_mean  | 108      |
+|    death_rate         | 1        |
+|    hits_mean          | 4.56     |
+|    kills_mean         | 4.56     |
+|    length_mean        | 127      |
+|    native_reward_mean | 3.56     |
+|    reward_mean        | 2.38     |
+|    reward_std         | 2.66     |
+|    shots_mean         | 20.7     |
+| rollout/              |          |
+|    ep_len_mean        | 120      |
+|    ep_rew_mean        | 1.89     |
+| time/                 |          |
+|    fps                | 228      |
+|    iterations         | 10       |
+|    time_elapsed       | 179      |
+|    total_timesteps    | 40960    |
+------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.237       |
+|    damage_dealt_mean    | 48.2        |
+|    damage_taken_mean    | 108         |
+|    death_rate           | 1           |
+|    hits_mean            | 4.82        |
+|    kills_mean           | 4.82        |
+|    length_mean          | 121         |
+|    native_reward_mean   | 3.82        |
+|    reward_mean          | 2.68        |
+|    reward_std           | 2.05        |
+|    shots_mean           | 20          |
+| rollout/                |             |
+|    ep_len_mean          | 123         |
+|    ep_rew_mean          | 2.47        |
+| time/                   |             |
+|    fps                  | 228         |
+|    iterations           | 11          |
+|    time_elapsed         | 196         |
+|    total_timesteps      | 45056       |
+| train/                  |             |
+|    approx_kl            | 0.009353232 |
+|    clip_fraction        | 0.0884      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.846      |
+|    explained_variance   | 0.406       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.203       |
+|    n_updates            | 30          |
+|    policy_gradient_loss | -0.00782    |
+|    value_loss           | 0.501       |
+-----------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.244       |
+|    damage_dealt_mean    | 50.8        |
+|    damage_taken_mean    | 108         |
+|    death_rate           | 1           |
+|    hits_mean            | 5.1         |
+|    kills_mean           | 5.1         |
+|    length_mean          | 124         |
+|    native_reward_mean   | 4.1         |
+|    reward_mean          | 3.01        |
+|    reward_std           | 2.23        |
+|    shots_mean           | 20.5        |
+| rollout/                |             |
+|    ep_len_mean          | 128         |
+|    ep_rew_mean          | 3.03        |
+| time/                   |             |
+|    fps                  | 229         |
+|    iterations           | 12          |
+|    time_elapsed         | 214         |
+|    total_timesteps      | 49152       |
+| train/                  |             |
+|    approx_kl            | 0.006532197 |
+|    clip_fraction        | 0.074       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.839      |
+|    explained_variance   | 0.357       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.263       |
+|    n_updates            | 33          |
+|    policy_gradient_loss | -0.00649    |
+|    value_loss           | 0.534       |
+-----------------------------------------
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.265        |
+|    damage_dealt_mean    | 58.1         |
+|    damage_taken_mean    | 110          |
+|    death_rate           | 1            |
+|    hits_mean            | 5.8          |
+|    kills_mean           | 5.8          |
+|    length_mean          | 137          |
+|    native_reward_mean   | 4.8          |
+|    reward_mean          | 3.86         |
+|    reward_std           | 2.67         |
+|    shots_mean           | 21.2         |
+| rollout/                |              |
+|    ep_len_mean          | 130          |
+|    ep_rew_mean          | 3.4          |
+| time/                   |              |
+|    fps                  | 229          |
+|    iterations           | 13           |
+|    time_elapsed         | 231          |
+|    total_timesteps      | 53248        |
+| train/                  |              |
+|    approx_kl            | 0.0064189304 |
+|    clip_fraction        | 0.0772       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.823       |
+|    explained_variance   | 0.277        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.365        |
+|    n_updates            | 36           |
+|    policy_gradient_loss | -0.00615     |
+|    value_loss           | 0.647        |
+------------------------------------------
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.278        |
+|    damage_dealt_mean    | 62.5         |
+|    damage_taken_mean    | 110          |
+|    death_rate           | 1            |
+|    hits_mean            | 6.22         |
+|    kills_mean           | 6.22         |
+|    length_mean          | 148          |
+|    native_reward_mean   | 5.22         |
+|    reward_mean          | 4.36         |
+|    reward_std           | 2.71         |
+|    shots_mean           | 21.6         |
+| rollout/                |              |
+|    ep_len_mean          | 140          |
+|    ep_rew_mean          | 3.9          |
+| time/                   |              |
+|    fps                  | 231          |
+|    iterations           | 14           |
+|    time_elapsed         | 248          |
+|    total_timesteps      | 57344        |
+| train/                  |              |
+|    approx_kl            | 0.0058952346 |
+|    clip_fraction        | 0.0696       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.816       |
+|    explained_variance   | 0.344        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.256        |
+|    n_updates            | 39           |
+|    policy_gradient_loss | -0.00387     |
+|    value_loss           | 0.623        |
+------------------------------------------
+Eval num_timesteps=60000, episode_reward=17.03 +/- 5.85
+Episode length: 323.30 +/- 82.69
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.276       |
+|    damage_dealt_mean    | 63.7        |
+|    damage_taken_mean    | 110         |
+|    death_rate           | 1           |
+|    hits_mean            | 6.4         |
+|    kills_mean           | 6.4         |
+|    length_mean          | 153         |
+|    native_reward_mean   | 5.4         |
+|    reward_mean          | 4.56        |
+|    reward_std           | 2.64        |
+|    shots_mean           | 22.5        |
+| eval/                   |             |
+|    mean_ep_length       | 323         |
+|    mean_reward          | 17          |
+| time/                   |             |
+|    total_timesteps      | 60000       |
+| train/                  |             |
+|    approx_kl            | 0.006473456 |
+|    clip_fraction        | 0.0776      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.734      |
+|    explained_variance   | 0.303       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.349       |
+|    n_updates            | 42          |
+|    policy_gradient_loss | -0.00316    |
+|    value_loss           | 0.823       |
+-----------------------------------------
+New best mean reward!
+------------------------------------
+| episode/              |          |
+|    accuracy_mean      | 0.284    |
+|    damage_dealt_mean  | 67.1     |
+|    damage_taken_mean  | 111      |
+|    death_rate         | 1        |
+|    hits_mean          | 6.74     |
+|    kills_mean         | 6.74     |
+|    length_mean        | 161      |
+|    native_reward_mean | 5.74     |
+|    reward_mean        | 4.97     |
+|    reward_std         | 2.49     |
+|    shots_mean         | 23.2     |
+| rollout/              |          |
+|    ep_len_mean        | 150      |
+|    ep_rew_mean        | 4.51     |
+| time/                 |          |
+|    fps                | 225      |
+|    iterations         | 15       |
+|    time_elapsed       | 272      |
+|    total_timesteps    | 61440    |
+------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.287       |
+|    damage_dealt_mean    | 70.2        |
+|    damage_taken_mean    | 111         |
+|    death_rate           | 1           |
+|    hits_mean            | 7.02        |
+|    kills_mean           | 7.02        |
+|    length_mean          | 163         |
+|    native_reward_mean   | 6.02        |
+|    reward_mean          | 5.3         |
+|    reward_std           | 2.3         |
+|    shots_mean           | 24.1        |
+| rollout/                |             |
+|    ep_len_mean          | 157         |
+|    ep_rew_mean          | 4.93        |
+| time/                   |             |
+|    fps                  | 226         |
+|    iterations           | 16          |
+|    time_elapsed         | 289         |
+|    total_timesteps      | 65536       |
+| train/                  |             |
+|    approx_kl            | 0.008401559 |
+|    clip_fraction        | 0.0857      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.754      |
+|    explained_variance   | 0.502       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.246       |
+|    n_updates            | 45          |
+|    policy_gradient_loss | -0.00798    |
+|    value_loss           | 0.734       |
+-----------------------------------------
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.294        |
+|    damage_dealt_mean    | 70.8         |
+|    damage_taken_mean    | 110          |
+|    death_rate           | 1            |
+|    hits_mean            | 7.14         |
+|    kills_mean           | 7.14         |
+|    length_mean          | 163          |
+|    native_reward_mean   | 6.14         |
+|    reward_mean          | 5.44         |
+|    reward_std           | 2.26         |
+|    shots_mean           | 24.1         |
+| rollout/                |              |
+|    ep_len_mean          | 162          |
+|    ep_rew_mean          | 5.24         |
+| time/                   |              |
+|    fps                  | 226          |
+|    iterations           | 17           |
+|    time_elapsed         | 307          |
+|    total_timesteps      | 69632        |
+| train/                  |              |
+|    approx_kl            | 0.0088136755 |
+|    clip_fraction        | 0.11         |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.717       |
+|    explained_variance   | 0.513        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.222        |
+|    n_updates            | 48           |
+|    policy_gradient_loss | -0.00562     |
+|    value_loss           | 0.854        |
+------------------------------------------
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.294        |
+|    damage_dealt_mean    | 69.4         |
+|    damage_taken_mean    | 111          |
+|    death_rate           | 1            |
+|    hits_mean            | 7.14         |
+|    kills_mean           | 7.14         |
+|    length_mean          | 162          |
+|    native_reward_mean   | 6.14         |
+|    reward_mean          | 5.41         |
+|    reward_std           | 2.39         |
+|    shots_mean           | 23.9         |
+| rollout/                |              |
+|    ep_len_mean          | 162          |
+|    ep_rew_mean          | 5.44         |
+| time/                   |              |
+|    fps                  | 226          |
+|    iterations           | 18           |
+|    time_elapsed         | 325          |
+|    total_timesteps      | 73728        |
+| train/                  |              |
+|    approx_kl            | 0.0072340183 |
+|    clip_fraction        | 0.0917       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.697       |
+|    explained_variance   | 0.589        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.328        |
+|    n_updates            | 51           |
+|    policy_gradient_loss | -0.00526     |
+|    value_loss           | 0.884        |
+------------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.308       |
+|    damage_dealt_mean    | 74          |
+|    damage_taken_mean    | 110         |
+|    death_rate           | 1           |
+|    hits_mean            | 7.72        |
+|    kills_mean           | 7.72        |
+|    length_mean          | 165         |
+|    native_reward_mean   | 6.72        |
+|    reward_mean          | 6.08        |
+|    reward_std           | 2.23        |
+|    shots_mean           | 24.7        |
+| rollout/                |             |
+|    ep_len_mean          | 165         |
+|    ep_rew_mean          | 5.76        |
+| time/                   |             |
+|    fps                  | 227         |
+|    iterations           | 19          |
+|    time_elapsed         | 342         |
+|    total_timesteps      | 77824       |
+| train/                  |             |
+|    approx_kl            | 0.008025688 |
+|    clip_fraction        | 0.101       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.68       |
+|    explained_variance   | 0.665       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.448       |
+|    n_updates            | 54          |
+|    policy_gradient_loss | -0.00276    |
+|    value_loss           | 0.845       |
+-----------------------------------------
+Eval num_timesteps=80000, episode_reward=10.07 +/- 2.11
+Episode length: 218.90 +/- 29.45
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.312        |
+|    damage_dealt_mean    | 75.6         |
+|    damage_taken_mean    | 110          |
+|    death_rate           | 1            |
+|    hits_mean            | 7.88         |
+|    kills_mean           | 7.88         |
+|    length_mean          | 167          |
+|    native_reward_mean   | 6.88         |
+|    reward_mean          | 6.27         |
+|    reward_std           | 2.34         |
+|    shots_mean           | 24.9         |
+| eval/                   |              |
+|    mean_ep_length       | 219          |
+|    mean_reward          | 10.1         |
+| time/                   |              |
+|    total_timesteps      | 80000        |
+| train/                  |              |
+|    approx_kl            | 0.0117810415 |
+|    clip_fraction        | 0.117        |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.691       |
+|    explained_variance   | 0.671        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.386        |
+|    n_updates            | 57           |
+|    policy_gradient_loss | -0.00403     |
+|    value_loss           | 0.851        |
+------------------------------------------
+------------------------------------
+| episode/              |          |
+|    accuracy_mean      | 0.318    |
+|    damage_dealt_mean  | 78.3     |
+|    damage_taken_mean  | 109      |
+|    death_rate         | 1        |
+|    hits_mean          | 8.1      |
+|    kills_mean         | 8.1      |
+|    length_mean        | 171      |
+|    native_reward_mean | 7.1      |
+|    reward_mean        | 6.54     |
+|    reward_std         | 2.07     |
+|    shots_mean         | 25.3     |
+| rollout/              |          |
+|    ep_len_mean        | 168      |
+|    ep_rew_mean        | 6.11     |
+| time/                 |          |
+|    fps                | 224      |
+|    iterations         | 20       |
+|    time_elapsed       | 365      |
+|    total_timesteps    | 81920    |
+------------------------------------
+----------------------------------------
+| episode/                |            |
+|    accuracy_mean        | 0.325      |
+|    damage_dealt_mean    | 81.4       |
+|    damage_taken_mean    | 110        |
+|    death_rate           | 1          |
+|    hits_mean            | 8.34       |
+|    kills_mean           | 8.34       |
+|    length_mean          | 177        |
+|    native_reward_mean   | 7.34       |
+|    reward_mean          | 6.84       |
+|    reward_std           | 1.67       |
+|    shots_mean           | 25.6       |
+| rollout/                |            |
+|    ep_len_mean          | 170        |
+|    ep_rew_mean          | 6.36       |
+| time/                   |            |
+|    fps                  | 224        |
+|    iterations           | 21         |
+|    time_elapsed         | 383        |
+|    total_timesteps      | 86016      |
+| train/                  |            |
+|    approx_kl            | 0.01199263 |
+|    clip_fraction        | 0.132      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.641     |
+|    explained_variance   | 0.645      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.247      |
+|    n_updates            | 60         |
+|    policy_gradient_loss | -0.00585   |
+|    value_loss           | 0.975      |
+----------------------------------------
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.336        |
+|    damage_dealt_mean    | 82.2         |
+|    damage_taken_mean    | 111          |
+|    death_rate           | 1            |
+|    hits_mean            | 8.48         |
+|    kills_mean           | 8.48         |
+|    length_mean          | 178          |
+|    native_reward_mean   | 7.48         |
+|    reward_mean          | 7            |
+|    reward_std           | 1.7          |
+|    shots_mean           | 25.2         |
+| rollout/                |              |
+|    ep_len_mean          | 175          |
+|    ep_rew_mean          | 6.76         |
+| time/                   |              |
+|    fps                  | 225          |
+|    iterations           | 22           |
+|    time_elapsed         | 400          |
+|    total_timesteps      | 90112        |
+| train/                  |              |
+|    approx_kl            | 0.0071513094 |
+|    clip_fraction        | 0.105        |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.626       |
+|    explained_variance   | 0.74         |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.261        |
+|    n_updates            | 63           |
+|    policy_gradient_loss | -0.00327     |
+|    value_loss           | 0.719        |
+------------------------------------------
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.336        |
+|    damage_dealt_mean    | 82.6         |
+|    damage_taken_mean    | 110          |
+|    death_rate           | 1            |
+|    hits_mean            | 8.46         |
+|    kills_mean           | 8.46         |
+|    length_mean          | 176          |
+|    native_reward_mean   | 7.46         |
+|    reward_mean          | 6.99         |
+|    reward_std           | 2.12         |
+|    shots_mean           | 25           |
+| rollout/                |              |
+|    ep_len_mean          | 178          |
+|    ep_rew_mean          | 6.95         |
+| time/                   |              |
+|    fps                  | 225          |
+|    iterations           | 23           |
+|    time_elapsed         | 417          |
+|    total_timesteps      | 94208        |
+| train/                  |              |
+|    approx_kl            | 0.0075460803 |
+|    clip_fraction        | 0.0895       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.629       |
+|    explained_variance   | 0.716        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.315        |
+|    n_updates            | 66           |
+|    policy_gradient_loss | -0.00516     |
+|    value_loss           | 0.732        |
+------------------------------------------
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.357        |
+|    damage_dealt_mean    | 86.3         |
+|    damage_taken_mean    | 108          |
+|    death_rate           | 1            |
+|    hits_mean            | 9.08         |
+|    kills_mean           | 9.08         |
+|    length_mean          | 187          |
+|    native_reward_mean   | 8.08         |
+|    reward_mean          | 7.68         |
+|    reward_std           | 2.52         |
+|    shots_mean           | 25.2         |
+| rollout/                |              |
+|    ep_len_mean          | 185          |
+|    ep_rew_mean          | 7.5          |
+| time/                   |              |
+|    fps                  | 226          |
+|    iterations           | 24           |
+|    time_elapsed         | 433          |
+|    total_timesteps      | 98304        |
+| train/                  |              |
+|    approx_kl            | 0.0113872755 |
+|    clip_fraction        | 0.102        |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.591       |
+|    explained_variance   | 0.683        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.403        |
+|    n_updates            | 69           |
+|    policy_gradient_loss | -0.00482     |
+|    value_loss           | 0.758        |
+------------------------------------------
+Eval num_timesteps=100000, episode_reward=15.53 +/- 4.82
+Episode length: 286.00 +/- 82.94
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.382        |
+|    damage_dealt_mean    | 94.2         |
+|    damage_taken_mean    | 107          |
+|    death_rate           | 1            |
+|    hits_mean            | 9.72         |
+|    kills_mean           | 9.72         |
+|    length_mean          | 197          |
+|    native_reward_mean   | 8.72         |
+|    reward_mean          | 8.48         |
+|    reward_std           | 2.88         |
+|    shots_mean           | 25.3         |
+| eval/                   |              |
+|    mean_ep_length       | 286          |
+|    mean_reward          | 15.5         |
+| time/                   |              |
+|    total_timesteps      | 100000       |
+| train/                  |              |
+|    approx_kl            | 0.0076841307 |
+|    clip_fraction        | 0.101        |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.5         |
+|    explained_variance   | 0.594        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.421        |
+|    n_updates            | 72           |
+|    policy_gradient_loss | -0.00109     |
+|    value_loss           | 0.864        |
+------------------------------------------
+------------------------------------
+| episode/              |          |
+|    accuracy_mean      | 0.406    |
+|    damage_dealt_mean  | 99.2     |
+|    damage_taken_mean  | 108      |
+|    death_rate         | 1        |
+|    hits_mean          | 10.2     |
+|    kills_mean         | 10.2     |
+|    length_mean        | 205      |
+|    native_reward_mean | 9.24     |
+|    reward_mean        | 9.1      |
+|    reward_std         | 3.1      |
+|    shots_mean         | 25       |
+| rollout/              |          |
+|    ep_len_mean        | 192      |
+|    ep_rew_mean        | 8.1      |
+| time/                 |          |
+|    fps                | 223      |
+|    iterations         | 25       |
+|    time_elapsed       | 457      |
+|    total_timesteps    | 102400   |
+------------------------------------
+----------------------------------------
+| episode/                |            |
+|    accuracy_mean        | 0.432      |
+|    damage_dealt_mean    | 104        |
+|    damage_taken_mean    | 107        |
+|    death_rate           | 1          |
+|    hits_mean            | 10.7       |
+|    kills_mean           | 10.7       |
+|    length_mean          | 211        |
+|    native_reward_mean   | 9.68       |
+|    reward_mean          | 9.64       |
+|    reward_std           | 3.06       |
+|    shots_mean           | 24.5       |
+| rollout/                |            |
+|    ep_len_mean          | 196        |
+|    ep_rew_mean          | 8.49       |
+| time/                   |            |
+|    fps                  | 224        |
+|    iterations           | 26         |
+|    time_elapsed         | 474        |
+|    total_timesteps      | 106496     |
+| train/                  |            |
+|    approx_kl            | 0.00814207 |
+|    clip_fraction        | 0.0815     |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.472     |
+|    explained_variance   | 0.584      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.419      |
+|    n_updates            | 75         |
+|    policy_gradient_loss | -0.00231   |
+|    value_loss           | 0.809      |
+----------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.432       |
+|    damage_dealt_mean    | 103         |
+|    damage_taken_mean    | 107         |
+|    death_rate           | 1           |
+|    hits_mean            | 10.4        |
+|    kills_mean           | 10.4        |
+|    length_mean          | 202         |
+|    native_reward_mean   | 9.4         |
+|    reward_mean          | 9.35        |
+|    reward_std           | 3.17        |
+|    shots_mean           | 23.8        |
+| rollout/                |             |
+|    ep_len_mean          | 201         |
+|    ep_rew_mean          | 9.08        |
+| time/                   |             |
+|    fps                  | 225         |
+|    iterations           | 27          |
+|    time_elapsed         | 491         |
+|    total_timesteps      | 110592      |
+| train/                  |             |
+|    approx_kl            | 0.008234976 |
+|    clip_fraction        | 0.0816      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.43       |
+|    explained_variance   | 0.638       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.312       |
+|    n_updates            | 78          |
+|    policy_gradient_loss | -0.00233    |
+|    value_loss           | 0.877       |
+-----------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.445       |
+|    damage_dealt_mean    | 107         |
+|    damage_taken_mean    | 108         |
+|    death_rate           | 1           |
+|    hits_mean            | 10.8        |
+|    kills_mean           | 10.8        |
+|    length_mean          | 210         |
+|    native_reward_mean   | 9.82        |
+|    reward_mean          | 9.83        |
+|    reward_std           | 2.6         |
+|    shots_mean           | 24.3        |
+| rollout/                |             |
+|    ep_len_mean          | 211         |
+|    ep_rew_mean          | 9.71        |
+| time/                   |             |
+|    fps                  | 225         |
+|    iterations           | 28          |
+|    time_elapsed         | 509         |
+|    total_timesteps      | 114688      |
+| train/                  |             |
+|    approx_kl            | 0.009316016 |
+|    clip_fraction        | 0.0845      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.4        |
+|    explained_variance   | 0.618       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.614       |
+|    n_updates            | 81          |
+|    policy_gradient_loss | -0.0028     |
+|    value_loss           | 0.879       |
+-----------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.451       |
+|    damage_dealt_mean    | 109         |
+|    damage_taken_mean    | 108         |
+|    death_rate           | 1           |
+|    hits_mean            | 11.2        |
+|    kills_mean           | 11.2        |
+|    length_mean          | 216         |
+|    native_reward_mean   | 10.2        |
+|    reward_mean          | 10.2        |
+|    reward_std           | 2.39        |
+|    shots_mean           | 24.7        |
+| rollout/                |             |
+|    ep_len_mean          | 212         |
+|    ep_rew_mean          | 9.95        |
+| time/                   |             |
+|    fps                  | 225         |
+|    iterations           | 29          |
+|    time_elapsed         | 527         |
+|    total_timesteps      | 118784      |
+| train/                  |             |
+|    approx_kl            | 0.008160274 |
+|    clip_fraction        | 0.0854      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.379      |
+|    explained_variance   | 0.592       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.317       |
+|    n_updates            | 84          |
+|    policy_gradient_loss | -0.00287    |
+|    value_loss           | 1.04        |
+-----------------------------------------
+Eval num_timesteps=120000, episode_reward=16.89 +/- 2.60
+Episode length: 311.90 +/- 35.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 312         |
+|    mean_reward          | 16.9        |
+| time/                   |             |
+|    total_timesteps      | 120000      |
+| train/                  |             |
+|    approx_kl            | 0.008416617 |
+|    clip_fraction        | 0.0775      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.372      |
+|    explained_variance   | 0.578       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.347       |
+|    n_updates            | 87          |
+|    policy_gradient_loss | -0.00211    |
+|    value_loss           | 0.943       |
+-----------------------------------------
+------------------------------------
+| episode/              |          |
+|    accuracy_mean      | 0.454    |
+|    damage_dealt_mean  | 110      |
+|    damage_taken_mean  | 109      |
+|    death_rate         | 1        |
+|    hits_mean          | 11.3     |
+|    kills_mean         | 11.3     |
+|    length_mean        | 219      |
+|    native_reward_mean | 10.3     |
+|    reward_mean        | 10.4     |
+|    reward_std         | 2.51     |
+|    shots_mean         | 24.9     |
+| rollout/              |          |
+|    ep_len_mean        | 213      |
+|    ep_rew_mean        | 10       |
+| time/                 |          |
+|    fps                | 222      |
+|    iterations         | 30       |
+|    time_elapsed       | 553      |
+|    total_timesteps    | 122880   |
+------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.451       |
+|    damage_dealt_mean    | 114         |
+|    damage_taken_mean    | 109         |
+|    death_rate           | 1           |
+|    hits_mean            | 11.4        |
+|    kills_mean           | 11.4        |
+|    length_mean          | 220         |
+|    native_reward_mean   | 10.4        |
+|    reward_mean          | 10.6        |
+|    reward_std           | 2.4         |
+|    shots_mean           | 25.3        |
+| rollout/                |             |
+|    ep_len_mean          | 214         |
+|    ep_rew_mean          | 10.1        |
+| time/                   |             |
+|    fps                  | 222         |
+|    iterations           | 31          |
+|    time_elapsed         | 570         |
+|    total_timesteps      | 126976      |
+| train/                  |             |
+|    approx_kl            | 0.010646422 |
+|    clip_fraction        | 0.0969      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.404      |
+|    explained_variance   | 0.613       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.328       |
+|    n_updates            | 90          |
+|    policy_gradient_loss | -0.000709   |
+|    value_loss           | 1.2         |
+-----------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.446       |
+|    damage_dealt_mean    | 114         |
+|    damage_taken_mean    | 110         |
+|    death_rate           | 1           |
+|    hits_mean            | 11.3        |
+|    kills_mean           | 11.3        |
+|    length_mean          | 218         |
+|    native_reward_mean   | 10.3        |
+|    reward_mean          | 10.5        |
+|    reward_std           | 2.52        |
+|    shots_mean           | 25.3        |
+| rollout/                |             |
+|    ep_len_mean          | 219         |
+|    ep_rew_mean          | 10.4        |
+| time/                   |             |
+|    fps                  | 222         |
+|    iterations           | 32          |
+|    time_elapsed         | 588         |
+|    total_timesteps      | 131072      |
+| train/                  |             |
+|    approx_kl            | 0.009290157 |
+|    clip_fraction        | 0.0907      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.414      |
+|    explained_variance   | 0.654       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.391       |
+|    n_updates            | 93          |
+|    policy_gradient_loss | -0.00116    |
+|    value_loss           | 1.28        |
+-----------------------------------------
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.453        |
+|    damage_dealt_mean    | 117          |
+|    damage_taken_mean    | 109          |
+|    death_rate           | 1            |
+|    hits_mean            | 11.5         |
+|    kills_mean           | 11.5         |
+|    length_mean          | 221          |
+|    native_reward_mean   | 10.5         |
+|    reward_mean          | 10.7         |
+|    reward_std           | 2.27         |
+|    shots_mean           | 25.3         |
+| rollout/                |              |
+|    ep_len_mean          | 221          |
+|    ep_rew_mean          | 10.7         |
+| time/                   |              |
+|    fps                  | 223          |
+|    iterations           | 33           |
+|    time_elapsed         | 606          |
+|    total_timesteps      | 135168       |
+| train/                  |              |
+|    approx_kl            | 0.0092151705 |
+|    clip_fraction        | 0.0865       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.364       |
+|    explained_variance   | 0.58         |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.467        |
+|    n_updates            | 96           |
+|    policy_gradient_loss | -0.00276     |
+|    value_loss           | 1.1          |
+------------------------------------------
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.487        |
+|    damage_dealt_mean    | 122          |
+|    damage_taken_mean    | 108          |
+|    death_rate           | 1            |
+|    hits_mean            | 12.2         |
+|    kills_mean           | 12.2         |
+|    length_mean          | 229          |
+|    native_reward_mean   | 11.2         |
+|    reward_mean          | 11.6         |
+|    reward_std           | 2.46         |
+|    shots_mean           | 25.1         |
+| rollout/                |              |
+|    ep_len_mean          | 224          |
+|    ep_rew_mean          | 11           |
+| time/                   |              |
+|    fps                  | 223          |
+|    iterations           | 34           |
+|    time_elapsed         | 622          |
+|    total_timesteps      | 139264       |
+| train/                  |              |
+|    approx_kl            | 0.0125186555 |
+|    clip_fraction        | 0.0964       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.364       |
+|    explained_variance   | 0.599        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.299        |
+|    n_updates            | 99           |
+|    policy_gradient_loss | -0.00457     |
+|    value_loss           | 0.974        |
+------------------------------------------
+Eval num_timesteps=140000, episode_reward=18.24 +/- 2.36
+Episode length: 322.50 +/- 31.71
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 322         |
+|    mean_reward          | 18.2        |
+| time/                   |             |
+|    total_timesteps      | 140000      |
+| train/                  |             |
+|    approx_kl            | 0.008171206 |
+|    clip_fraction        | 0.0808      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.352      |
+|    explained_variance   | 0.512       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.448       |
+|    n_updates            | 102         |
+|    policy_gradient_loss | -0.00264    |
+|    value_loss           | 1.29        |
+-----------------------------------------
+New best mean reward!
+------------------------------------
+| episode/              |          |
+|    accuracy_mean      | 0.489    |
+|    damage_dealt_mean  | 122      |
+|    damage_taken_mean  | 107      |
+|    death_rate         | 1        |
+|    hits_mean          | 12.3     |
+|    kills_mean         | 12.3     |
+|    length_mean        | 231      |
+|    native_reward_mean | 11.3     |
+|    reward_mean        | 11.7     |
+|    reward_std         | 2.52     |
+|    shots_mean         | 25.2     |
+| rollout/              |          |
+|    ep_len_mean        | 227      |
+|    ep_rew_mean        | 11.3     |
+| time/                 |          |
+|    fps                | 221      |
+|    iterations         | 35       |
+|    time_elapsed       | 647      |
+|    total_timesteps    | 143360   |
+------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.529       |
+|    damage_dealt_mean    | 132         |
+|    damage_taken_mean    | 108         |
+|    death_rate           | 1           |
+|    hits_mean            | 13.2        |
+|    kills_mean           | 13.2        |
+|    length_mean          | 236         |
+|    native_reward_mean   | 12.2        |
+|    reward_mean          | 12.7        |
+|    reward_std           | 2.94        |
+|    shots_mean           | 24.9        |
+| rollout/                |             |
+|    ep_len_mean          | 230         |
+|    ep_rew_mean          | 11.8        |
+| time/                   |             |
+|    fps                  | 221         |
+|    iterations           | 36          |
+|    time_elapsed         | 665         |
+|    total_timesteps      | 147456      |
+| train/                  |             |
+|    approx_kl            | 0.014474651 |
+|    clip_fraction        | 0.113       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.353      |
+|    explained_variance   | 0.555       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.409       |
+|    n_updates            | 105         |
+|    policy_gradient_loss | -0.00287    |
+|    value_loss           | 1.06        |
+-----------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.549       |
+|    damage_dealt_mean    | 139         |
+|    damage_taken_mean    | 108         |
+|    death_rate           | 1           |
+|    hits_mean            | 13.8        |
+|    kills_mean           | 13.8        |
+|    length_mean          | 248         |
+|    native_reward_mean   | 12.8        |
+|    reward_mean          | 13.5        |
+|    reward_std           | 3.38        |
+|    shots_mean           | 25.1        |
+| rollout/                |             |
+|    ep_len_mean          | 239         |
+|    ep_rew_mean          | 12.6        |
+| time/                   |             |
+|    fps                  | 221         |
+|    iterations           | 37          |
+|    time_elapsed         | 682         |
+|    total_timesteps      | 151552      |
+| train/                  |             |
+|    approx_kl            | 0.008604242 |
+|    clip_fraction        | 0.076       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.341      |
+|    explained_variance   | 0.624       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.85        |
+|    n_updates            | 108         |
+|    policy_gradient_loss | -0.00111    |
+|    value_loss           | 1.09        |
+-----------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.554       |
+|    damage_dealt_mean    | 143         |
+|    damage_taken_mean    | 109         |
+|    death_rate           | 1           |
+|    hits_mean            | 14          |
+|    kills_mean           | 14          |
+|    length_mean          | 250         |
+|    native_reward_mean   | 13          |
+|    reward_mean          | 13.7        |
+|    reward_std           | 3.32        |
+|    shots_mean           | 25.1        |
+| rollout/                |             |
+|    ep_len_mean          | 242         |
+|    ep_rew_mean          | 12.9        |
+| time/                   |             |
+|    fps                  | 222         |
+|    iterations           | 38          |
+|    time_elapsed         | 700         |
+|    total_timesteps      | 155648      |
+| train/                  |             |
+|    approx_kl            | 0.011805652 |
+|    clip_fraction        | 0.0945      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.331      |
+|    explained_variance   | 0.649       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.605       |
+|    n_updates            | 111         |
+|    policy_gradient_loss | -0.001      |
+|    value_loss           | 1.05        |
+-----------------------------------------
+----------------------------------------
+| episode/                |            |
+|    accuracy_mean        | 0.556      |
+|    damage_dealt_mean    | 143        |
+|    damage_taken_mean    | 109        |
+|    death_rate           | 1          |
+|    hits_mean            | 14         |
+|    kills_mean           | 14         |
+|    length_mean          | 254        |
+|    native_reward_mean   | 13         |
+|    reward_mean          | 13.7       |
+|    reward_std           | 3.34       |
+|    shots_mean           | 25.2       |
+| rollout/                |            |
+|    ep_len_mean          | 246        |
+|    ep_rew_mean          | 13.3       |
+| time/                   |            |
+|    fps                  | 222        |
+|    iterations           | 39         |
+|    time_elapsed         | 718        |
+|    total_timesteps      | 159744     |
+| train/                  |            |
+|    approx_kl            | 0.01060946 |
+|    clip_fraction        | 0.105      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.347     |
+|    explained_variance   | 0.671      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.368      |
+|    n_updates            | 114        |
+|    policy_gradient_loss | -0.0086    |
+|    value_loss           | 1.09       |
+----------------------------------------
+Eval num_timesteps=160000, episode_reward=16.29 +/- 3.55
+Episode length: 289.30 +/- 39.31
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 289         |
+|    mean_reward          | 16.3        |
+| time/                   |             |
+|    total_timesteps      | 160000      |
+| train/                  |             |
+|    approx_kl            | 0.008742504 |
+|    clip_fraction        | 0.0802      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.347      |
+|    explained_variance   | 0.593       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.465       |
+|    n_updates            | 117         |
+|    policy_gradient_loss | -0.00213    |
+|    value_loss           | 1.27        |
+-----------------------------------------
+------------------------------------
+| episode/              |          |
+|    accuracy_mean      | 0.544    |
+|    damage_dealt_mean  | 138      |
+|    damage_taken_mean  | 109      |
+|    death_rate         | 1        |
+|    hits_mean          | 13.8     |
+|    kills_mean         | 13.8     |
+|    length_mean        | 252      |
+|    native_reward_mean | 12.8     |
+|    reward_mean        | 13.5     |
+|    reward_std         | 2.72     |
+|    shots_mean         | 25.4     |
+| rollout/              |          |
+|    ep_len_mean        | 250      |
+|    ep_rew_mean        | 13.5     |
+| time/                 |          |
+|    fps                | 220      |
+|    iterations         | 40       |
+|    time_elapsed       | 743      |
+|    total_timesteps    | 163840   |
+------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.544       |
+|    damage_dealt_mean    | 139         |
+|    damage_taken_mean    | 109         |
+|    death_rate           | 1           |
+|    hits_mean            | 13.9        |
+|    kills_mean           | 13.9        |
+|    length_mean          | 254         |
+|    native_reward_mean   | 12.9        |
+|    reward_mean          | 13.6        |
+|    reward_std           | 2.51        |
+|    shots_mean           | 25.6        |
+| rollout/                |             |
+|    ep_len_mean          | 252         |
+|    ep_rew_mean          | 13.6        |
+| time/                   |             |
+|    fps                  | 220         |
+|    iterations           | 41          |
+|    time_elapsed         | 760         |
+|    total_timesteps      | 167936      |
+| train/                  |             |
+|    approx_kl            | 0.012556829 |
+|    clip_fraction        | 0.116       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.387      |
+|    explained_variance   | 0.638       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.635       |
+|    n_updates            | 120         |
+|    policy_gradient_loss | -0.000209   |
+|    value_loss           | 1.17        |
+-----------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.517       |
+|    damage_dealt_mean    | 132         |
+|    damage_taken_mean    | 110         |
+|    death_rate           | 1           |
+|    hits_mean            | 13.2        |
+|    kills_mean           | 13.3        |
+|    length_mean          | 240         |
+|    native_reward_mean   | 12.3        |
+|    reward_mean          | 12.8        |
+|    reward_std           | 2.15        |
+|    shots_mean           | 25.7        |
+| rollout/                |             |
+|    ep_len_mean          | 245         |
+|    ep_rew_mean          | 13.1        |
+| time/                   |             |
+|    fps                  | 221         |
+|    iterations           | 42          |
+|    time_elapsed         | 777         |
+|    total_timesteps      | 172032      |
+| train/                  |             |
+|    approx_kl            | 0.012083035 |
+|    clip_fraction        | 0.104       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.362      |
+|    explained_variance   | 0.683       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.396       |
+|    n_updates            | 123         |
+|    policy_gradient_loss | -0.00431    |
+|    value_loss           | 1.07        |
+-----------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.514       |
+|    damage_dealt_mean    | 132         |
+|    damage_taken_mean    | 109         |
+|    death_rate           | 1           |
+|    hits_mean            | 13.1        |
+|    kills_mean           | 13.1        |
+|    length_mean          | 232         |
+|    native_reward_mean   | 12.1        |
+|    reward_mean          | 12.6        |
+|    reward_std           | 2.51        |
+|    shots_mean           | 25.7        |
+| rollout/                |             |
+|    ep_len_mean          | 242         |
+|    ep_rew_mean          | 13.1        |
+| time/                   |             |
+|    fps                  | 221         |
+|    iterations           | 43          |
+|    time_elapsed         | 794         |
+|    total_timesteps      | 176128      |
+| train/                  |             |
+|    approx_kl            | 0.013042899 |
+|    clip_fraction        | 0.125       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.449      |
+|    explained_variance   | 0.726       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.697       |
+|    n_updates            | 126         |
+|    policy_gradient_loss | -0.00412    |
+|    value_loss           | 1.16        |
+-----------------------------------------
+Eval num_timesteps=180000, episode_reward=5.61 +/- 4.66
+Episode length: 152.70 +/- 61.73
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.517       |
+|    damage_dealt_mean    | 132         |
+|    damage_taken_mean    | 110         |
+|    death_rate           | 1           |
+|    hits_mean            | 13.2        |
+|    kills_mean           | 13.2        |
+|    length_mean          | 232         |
+|    native_reward_mean   | 12.2        |
+|    reward_mean          | 12.7        |
+|    reward_std           | 2.56        |
+|    shots_mean           | 25.7        |
+| eval/                   |             |
+|    mean_ep_length       | 153         |
+|    mean_reward          | 5.61        |
+| time/                   |             |
+|    total_timesteps      | 180000      |
+| train/                  |             |
+|    approx_kl            | 0.012420984 |
+|    clip_fraction        | 0.105       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.357      |
+|    explained_variance   | 0.681       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.617       |
+|    n_updates            | 129         |
+|    policy_gradient_loss | -0.00195    |
+|    value_loss           | 1.31        |
+-----------------------------------------
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 243      |
+|    ep_rew_mean     | 13.1     |
+| time/              |          |
+|    fps             | 221      |
+|    iterations      | 44       |
+|    time_elapsed    | 815      |
+|    total_timesteps | 180224   |
+---------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.536       |
+|    damage_dealt_mean    | 137         |
+|    damage_taken_mean    | 109         |
+|    death_rate           | 1           |
+|    hits_mean            | 13.9        |
+|    kills_mean           | 13.9        |
+|    length_mean          | 248         |
+|    native_reward_mean   | 12.9        |
+|    reward_mean          | 13.6        |
+|    reward_std           | 2.7         |
+|    shots_mean           | 26          |
+| rollout/                |             |
+|    ep_len_mean          | 243         |
+|    ep_rew_mean          | 13.2        |
+| time/                   |             |
+|    fps                  | 221         |
+|    iterations           | 45          |
+|    time_elapsed         | 832         |
+|    total_timesteps      | 184320      |
+| train/                  |             |
+|    approx_kl            | 0.012024747 |
+|    clip_fraction        | 0.104       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.357      |
+|    explained_variance   | 0.708       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.607       |
+|    n_updates            | 132         |
+|    policy_gradient_loss | -0.00174    |
+|    value_loss           | 1.32        |
+-----------------------------------------
+----------------------------------------
+| episode/                |            |
+|    accuracy_mean        | 0.541      |
+|    damage_dealt_mean    | 139        |
+|    damage_taken_mean    | 109        |
+|    death_rate           | 1          |
+|    hits_mean            | 14         |
+|    kills_mean           | 14         |
+|    length_mean          | 249        |
+|    native_reward_mean   | 13         |
+|    reward_mean          | 13.6       |
+|    reward_std           | 2.56       |
+|    shots_mean           | 25.8       |
+| rollout/                |            |
+|    ep_len_mean          | 240        |
+|    ep_rew_mean          | 13.2       |
+| time/                   |            |
+|    fps                  | 221        |
+|    iterations           | 46         |
+|    time_elapsed         | 850        |
+|    total_timesteps      | 188416     |
+| train/                  |            |
+|    approx_kl            | 0.01190793 |
+|    clip_fraction        | 0.104      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.316     |
+|    explained_variance   | 0.701      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.492      |
+|    n_updates            | 135        |
+|    policy_gradient_loss | 0.00139    |
+|    value_loss           | 1.26       |
+----------------------------------------
+------------------------------------------
+| episode/                |              |
+|    accuracy_mean        | 0.54         |
+|    damage_dealt_mean    | 137          |
+|    damage_taken_mean    | 109          |
+|    death_rate           | 1            |
+|    hits_mean            | 13.7         |
+|    kills_mean           | 13.7         |
+|    length_mean          | 245          |
+|    native_reward_mean   | 12.7         |
+|    reward_mean          | 13.3         |
+|    reward_std           | 3.32         |
+|    shots_mean           | 25.2         |
+| rollout/                |              |
+|    ep_len_mean          | 240          |
+|    ep_rew_mean          | 13.1         |
+| time/                   |              |
+|    fps                  | 221          |
+|    iterations           | 47           |
+|    time_elapsed         | 867          |
+|    total_timesteps      | 192512       |
+| train/                  |              |
+|    approx_kl            | 0.0127179455 |
+|    clip_fraction        | 0.0924       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.297       |
+|    explained_variance   | 0.765        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.812        |
+|    n_updates            | 138          |
+|    policy_gradient_loss | -0.00296     |
+|    value_loss           | 1.39         |
+------------------------------------------
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.572       |
+|    damage_dealt_mean    | 141         |
+|    damage_taken_mean    | 108         |
+|    death_rate           | 1           |
+|    hits_mean            | 14.2        |
+|    kills_mean           | 14.2        |
+|    length_mean          | 253         |
+|    native_reward_mean   | 13.2        |
+|    reward_mean          | 13.8        |
+|    reward_std           | 3.86        |
+|    shots_mean           | 24.6        |
+| rollout/                |             |
+|    ep_len_mean          | 252         |
+|    ep_rew_mean          | 13.9        |
+| time/                   |             |
+|    fps                  | 222         |
+|    iterations           | 48          |
+|    time_elapsed         | 884         |
+|    total_timesteps      | 196608      |
+| train/                  |             |
+|    approx_kl            | 0.015015237 |
+|    clip_fraction        | 0.0859      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.276      |
+|    explained_variance   | 0.644       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.792       |
+|    n_updates            | 141         |
+|    policy_gradient_loss | 0.00325     |
+|    value_loss           | 1.73        |
+-----------------------------------------
+Eval num_timesteps=200000, episode_reward=18.38 +/- 3.11
+Episode length: 317.80 +/- 43.16
+-----------------------------------------
+| episode/                |             |
+|    accuracy_mean        | 0.596       |
+|    damage_dealt_mean    | 148         |
+|    damage_taken_mean    | 108         |
+|    death_rate           | 1           |
+|    hits_mean            | 14.9        |
+|    kills_mean           | 14.9        |
+|    length_mean          | 267         |
+|    native_reward_mean   | 13.9        |
+|    reward_mean          | 14.7        |
+|    reward_std           | 3.92        |
+|    shots_mean           | 24.8        |
+| eval/                   |             |
+|    mean_ep_length       | 318         |
+|    mean_reward          | 18.4        |
+| time/                   |             |
+|    total_timesteps      | 200000      |
+| train/                  |             |
+|    approx_kl            | 0.011437483 |
+|    clip_fraction        | 0.072       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.246      |
+|    explained_variance   | 0.668       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.159       |
+|    n_updates            | 144         |
+|    policy_gradient_loss | -0.00103    |
+|    value_loss           | 1.2         |
+-----------------------------------------
+New best mean reward!
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 260      |
+|    ep_rew_mean     | 14.3     |
+| time/              |          |
+|    fps             | 220      |
+|    iterations      | 49       |
+|    time_elapsed    | 909      |
+|    total_timesteps | 200704   |
+---------------------------------
+[train] Saved final model to D:\Plug\SlutProjekt\results\runs\dtc_shaped_s2\final_model.zip
+[train] Done: 200,704 timesteps in 15.8 min (211 steps/s)
+EXIT=0

@@ -1,0 +1,56 @@
+# Baseline on deadly_corridor: ViZDoom native reward (corridor progress Δx, death penalty -100, ...).
+run_name: deadly_corridor_native
+output_dir: results
+
+env:
+  scenario: deadly_corridor
+  obs_mode: pixels
+  frame_stack: 4
+  frame_skip: 4
+  img_size: 84
+  obs_color: gray
+  crop_top: 0
+  crop_bottom: 0
+  crop_sides: 0
+  render_hud: false
+  render_weapon: true
+  render_crosshair: false
+  render_particles: true
+  render_decals: true
+  screen_flashes: false
+  doom_skill: null
+  episode_timeout: null
+  action_set: default
+
+reward:
+  mode: native
+
+ppo:
+  total_timesteps: 1000000
+  n_envs: 8
+  n_steps: 256
+  batch_size: 256
+  n_epochs: 4
+  learning_rate: 0.00025
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  features_dim: 256
+  device: auto
+  torch_num_threads: 1
+  seed: 42
+  verbose: 1
+
+eval:
+  eval_freq: 50000
+  n_eval_episodes: 10
+  save_best: true
+
+logging:
+  checkpoint_freq: 100000
+  log_every_episodes: 10
+  window: 50
+  tensorboard: true
